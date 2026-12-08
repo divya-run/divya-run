@@ -18,6 +18,12 @@ I am a software engineer with 8+ years of experience in Dubai, now doing an MS i
 
 Consent-gated disclosure in tool-using agents (CMPE 253, Track A). The paper is in progress, not published. The probe, results, and demo are in the consent-gateway repo above.
 
+## Hackathons and publication
+
+- **IoT-Based Real-Time Signature Authentication and Transfer Using DNA Encryption** — IEEE NGCT 2017 (ieeexplore.ieee.org/document/7877380)
+- **MCP Bouncer, AI Agent Security Proxy (2025)** — Built a zero-trust security proxy intercepting MCP tool calls to prevent prompt injection and unauthorized tool use. Finalist, A10 Networks "In-TEN-tion" Hackathon; selected as SJSU graduate capstone project.
+- **CareCompanion, AI Caregiving Assistant (2025)** — Built real-time, hands-free caregiving guidance on smart glasses, calling NVIDIA vision models through MCP tool calling. Top 10, NVIDIA Agents for Impact Hackathon.
+
 ## Stack
 
 Python, TypeScript, JavaScript, C++, HTML/CSS. PyTorch, vLLM, gRPC, MCP, Git, Slurm/HPC. What I use depends on the project; the repos above show the real stack per project.
