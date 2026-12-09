@@ -14,19 +14,23 @@ I am a software engineer with 8+ years of experience in Dubai, now doing an MS i
 
 **[Sunny's Options Game](https://github.com/divya-run/sunny-options-game)** — A playable options trading game, 6 levels, 18 rounds, built to teach options by playing. [Play it](https://sunny-options-game-options5.vercel.app/)
 
+**[MCP Bouncer](https://github.com/divya-run/mcp-bouncer-public)** — Zero-trust proxy that checks every MCP tool call with Auth0 JWT identity, role-based access and an LLM injection detector, and blocks 4 live attacks. Finalist, A10 Networks "In-TEN-tion" Hackathon.
+
+**[CareCompanion](https://github.com/divya-run/compancare)** — Streams a caregiver's view from Ray-Ban Meta glasses to NVIDIA NIM Vision, then a Nemotron-Ultra 253B agent with tool calling gives real-time, hands-free guidance and flags escalations. Top 10, NVIDIA Agents for Impact Hackathon.
+
 ## Research in progress
 
-Consent-gated disclosure in tool-using agents (CMPE 253, Track A). The paper is in progress, not published. The probe, results, and demo are in the consent-gateway repo above.
+Consent-gated disclosure in tool-using agents (CMPE 253 research project). The paper is in progress, not published. The probe, results, and demo are in the consent-gateway repo above.
 
 ## Hackathons and publication
 
-- **IoT-Based Real-Time Signature Authentication and Transfer Using DNA Encryption** — IEEE NGCT 2017 (ieeexplore.ieee.org/document/7877380)
-- **MCP Bouncer, AI Agent Security Proxy (2025)** — Built a zero-trust security proxy intercepting MCP tool calls to prevent prompt injection and unauthorized tool use. Finalist, A10 Networks "In-TEN-tion" Hackathon; selected as SJSU graduate capstone project.
-- **CareCompanion, AI Caregiving Assistant (2025)** — Built real-time, hands-free caregiving guidance on smart glasses, calling NVIDIA vision models through MCP tool calling. Top 10, NVIDIA Agents for Impact Hackathon.
+- **IoT-Based Real-Time Signature Authentication and Transfer Using DNA Encryption**: IEEE NGCT 2017 ([ieeexplore.ieee.org/document/7877380](https://ieeexplore.ieee.org/document/7877380))
+- **[MCP Bouncer](https://github.com/divya-run/mcp-bouncer-public), AI agent security proxy (2026)**: Zero-trust proxy that checks every MCP tool call with Auth0 JWT identity, role-based access and an LLM injection detector, and blocks 4 live attacks (exfiltration, privilege escalation, tool poisoning, cross-agent memory injection). Finalist, A10 Networks "In-TEN-tion" Hackathon; selected as SJSU graduate capstone project.
+- **[CareCompanion](https://github.com/divya-run/compancare), AI caregiving assistant (2026)**: Streams a caregiver's view from Ray-Ban Meta glasses to NVIDIA NIM Vision, then a Nemotron-Ultra 253B agent with tool calling gives real-time, hands-free guidance and flags escalations. Top 10, NVIDIA Agents for Impact Hackathon.
 
 ## Stack
 
-Python, TypeScript, JavaScript, C++, HTML/CSS. PyTorch, vLLM, gRPC, MCP, Git, Slurm/HPC. What I use depends on the project; the repos above show the real stack per project.
+Python, TypeScript, JavaScript, C++, Swift, HTML/CSS. PyTorch, vLLM, FastAPI, gRPC, MCP, Docker, Git, Slurm/HPC. What I use depends on the project; the repos above show the real stack per project.
 
 ## Contact
 
